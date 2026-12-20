@@ -1,0 +1,11 @@
+[b]Clock24 1.0.0[/b]
+Die Spieluhr nutzt das [b]24-Stunden-Format[/b] statt 12 Stunden mit AM/PM.
+HUD, Handy, PC und Wandmonitore zeigen dieselbe Uhr.
+Spieltempo, Tag/Nacht und Schlaf bleiben unverändert.
+Beim Beenden werden die Originaltexte wiederhergestellt.
+Braucht [b]PineLoader 1.1.0-alpha[/b].
+The game clock uses [b]24-hour[/b] time instead of 12-hour AM/PM.
+HUD, phone, PC, and wall monitors show the same clock.
+Game speed, day and night, and sleep stay unchanged.
+When the game exits, the original texts are restored.
+Needs [b]PineLoader 1.1.0-alpha[/b].

@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+*.class
+out/
+src/
+/Clock24_Discord.txt
